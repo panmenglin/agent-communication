@@ -1,0 +1,13 @@
+{
+  "name": "agent-communication",
+  "version": "1.0.0",
+  "description": "OpenClaw Agent 通讯 Skill - 跨 Agent 会话通讯方案",
+  "main": "scripts/communicator.js",
+  "keywords": ["agent", "communication", "session", "openclaw", "skill"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {},
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
